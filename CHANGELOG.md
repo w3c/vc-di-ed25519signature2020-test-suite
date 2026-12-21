@@ -1,5 +1,14 @@
 # w3c/vc-di-ed25519signature2020-test-suite ChangeLog
 
+## 1.1.1 - 2026-12-dd
+
+### Fixed
+- Set the test credential's `issuer` to the controller of the key that signs
+  it. The issuer was hardcoded to a DID that only matched the signing key when
+  `KEY_SEED_DB` was set, so verifiers that check issuer against the
+  verification method controller failed the "valid VC" test when the default
+  key seed was used.
+
 ## 1.1.0 - 2023-12-21
 
 ### Added
